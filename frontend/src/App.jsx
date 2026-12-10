@@ -128,7 +128,7 @@ function App() {
 
       ) : page === 'complaint' ? (
 
-        /* SUBMIT COMPLAINT PAGE */
+       
         <div>
           <h2>Submit a Complaint</h2>
 
