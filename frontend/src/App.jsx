@@ -2,19 +2,15 @@ import './App.css';
 import { useState } from 'react';
 
 function App() {
-  // Remember the current page
+
   const [page, setPage] = useState('login');
 
-  // Store user information
   const [email, setEmail] = useState('');
 
-  // Store complaints
   const [complaints, setComplaints] = useState([]);
 
-  // Store the complaint selected for details
   const [selectedComplaint, setSelectedComplaint] = useState(null);
 
-  // Login function
   function handleLogin(event) {
     event.preventDefault();
 
@@ -25,15 +21,12 @@ function App() {
     setPage('complaint');
   }
 
-  // Registration function
   function handleRegister(event) {
     event.preventDefault();
 
     alert('Registration successful!');
     setPage('login');
   }
-
-  // Submit complaint function
   function handleComplaint(event) {
     event.preventDefault();
 
